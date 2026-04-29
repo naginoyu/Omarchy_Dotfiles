@@ -1,0 +1,14 @@
+# Sensitive files - never commit these
+.config/gh/hosts.yml
+.config/git/credentials
+.config/google-chrome/
+.config/chromium/
+.config/brave-flags.conf
+.config/pulse/
+.config/dconf/
+.ssh/
+.gnupg/
+
+# Large or generated directories
+.cache/
+.local/share/Trash/
